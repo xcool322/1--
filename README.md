@@ -91,6 +91,7 @@ ORDER BY contact_name ASC
 LIMIT 8;
 Результат: У базі даних створено 8 основних таблиць: categories, customers, employees, order_items, orders, products, regions, suppliers.
 Скріншот
+screenshots/IMG_20261228_054134_191.jpg
 
 
 Отримати всі записи з таблиці customers.
